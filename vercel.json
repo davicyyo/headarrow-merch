@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://www.headarrow.com/merch",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "destination": "https://www.headarrow.com/merch",
       "permanent": false
