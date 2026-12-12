@@ -1,0 +1,5 @@
+{
+  "name": "headarrow-merch",
+  "private": true,
+  "scripts": { "test": "node --test tests/redirect.test.cjs" }
+}
